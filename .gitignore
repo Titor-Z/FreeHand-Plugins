@@ -1,0 +1,5 @@
+# 内部决策参考，不上传 GitHub
+AGENTS.md
+
+node_modules/
+.DS_Store

@@ -1,0 +1,23 @@
+{
+  "id": "price-manager",
+  "title": "计价器",
+  "description": "用自己的模型价格表为对话计价：按连接与模型绑定方案，启用后把生效单价发布给 FreeHand，停用或关闭计费权限时自动收回。",
+  "version": "0.2.0",
+  "engines": {
+    "freehand": ">=0.2.0",
+    "catalog": "^1",
+    "running": ">=0.1.0"
+  },
+  "requires": {
+    "ui.settings": "^1.0.0",
+    "ui.drawer": "^1.0.0",
+    "config.bridge.pricing": "^1.0.0"
+  },
+  "ui": {
+    "entry": "ui/index.js"
+  },
+  "host": {
+    "entry": "host/pricing.json",
+    "protocol": "freehand-pricing/1"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "usage-view",
+  "title": "用量视图",
+  "description": "把设置里的用量页换成更直观的费用视图：跟随计价器的货币符号，展示输入（缓存命中 / 未命中）、缓存写与输出的价格占比，并按模型拆分。",
+  "version": "0.1.0",
+  "engines": {
+    "freehand": ">=0.2.0",
+    "catalog": "^1",
+    "running": ">=0.1.0"
+  },
+  "requires": {
+    "ui.panel": "^1.0.0"
+  },
+  "ui": {
+    "entry": "ui/index.js",
+    "panels": [
+      "usage"
+    ]
+  }
+}

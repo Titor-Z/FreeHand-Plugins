@@ -1,0 +1,19 @@
+{
+  "id": "model-prefs",
+  "title": "模型偏好",
+  "description": "让输入框的模型选框支持按模型管理：显示或隐藏模型、记住每个模型的思考开关与强度、设置上下文窗口上限；偏好保存在插件状态中，对所有对话生效，停用插件即恢复官方选框。",
+  "version": "0.1.0",
+  "engines": {
+    "freehand": ">=0.2.0",
+    "catalog": "^1",
+    "running": ">=0.1.0"
+  },
+  "requires": {
+    "ui.model_picker": "^1.0.0",
+    "state.shared.read": "^1.0.0",
+    "state.shared.write": "^1.0.0"
+  },
+  "ui": {
+    "entry": "ui/index.js"
+  }
+}
