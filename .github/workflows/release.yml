@@ -1,0 +1,63 @@
+name: Plugin Release
+
+on:
+  push:
+    tags: ["*@*"]
+  workflow_dispatch:
+    inputs:
+      plugin:
+        description: 插件目录名（如 price-manager）
+        required: true
+      version:
+        description: 发布版本（需与 manifest.version 一致）
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - name: Resolve plugin and version
+        run: |
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ]; then
+            plugin="${{ inputs.plugin }}"
+            version="${{ inputs.version }}"
+            tag="${plugin}@${version}"
+          else
+            tag="$GITHUB_REF_NAME"
+            plugin="${tag%@*}"
+            version="${tag#*@}"
+          fi
+          test -d "$plugin" || { echo "插件目录不存在：$plugin"; exit 1; }
+          manifest_version=$(bun -e "console.log(JSON.parse(await Bun.file('${plugin}/manifest.json').text()).version)")
+          test "$manifest_version" = "$version" || { echo "manifest.version=$manifest_version 与发布版本 $version 不一致"; exit 1; }
+          echo "PLUGIN=$plugin" >> "$GITHUB_ENV"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "TAG=$tag" >> "$GITHUB_ENV"
+      - name: Validate manifests
+        run: bun scripts/verify.js
+      - name: Run plugin tests
+        run: bun test
+      - name: Package plugin
+        run: |
+          mkdir -p dist
+          zip -r "dist/${PLUGIN}-${VERSION}.zip" "$PLUGIN" -x "${PLUGIN}/tests/*" -x "*/.DS_Store"
+          ls -la dist
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "dist/${PLUGIN}-${VERSION}.zip" --clobber
+          else
+            gh release create "$TAG" "dist/${PLUGIN}-${VERSION}.zip" --title "$PLUGIN $VERSION" --generate-notes
+          fi

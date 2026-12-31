@@ -1,0 +1,23 @@
+name: Plugins CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - name: Validate plugin manifests
+        run: bun scripts/verify.js
+      - name: Run plugin tests
+        run: bun test
