@@ -1,0 +1,21 @@
+{
+  "id": "performance",
+  "title": "性能优化",
+  "description": "让 FreeHand 更省内存、首屏更快：可逐项开关视口外 Markdown 延迟渲染、大代码块延迟高亮、空闲内存释放、关闭界面释放 DOM、历史分页限制、通知窗口回收与启动调优。停用插件即恢复官方行为。",
+  "version": "0.1.0",
+  "engines": {
+    "freehand": ">=0.2.0",
+    "catalog": "^1",
+    "running": ">=0.1.0"
+  },
+  "requires": {
+    "ui.settings": "^1.0.0",
+    "ui.render_hook": "^1.0.0",
+    "host.performance": "^1.0.0",
+    "state.shared.read": "^1.0.0",
+    "state.shared.write": "^1.0.0"
+  },
+  "ui": {
+    "entry": "ui/index.js"
+  }
+}
