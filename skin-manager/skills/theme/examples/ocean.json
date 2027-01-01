@@ -1,0 +1,42 @@
+{
+  "schema": "freehand-theme/1",
+  "id": "ocean",
+  "name": "海洋",
+  "author": "FreeHand",
+  "description": "海洋蓝皮肤：更圆的圆角、更慢的启动动画与欢迎语",
+  "version": "1.0.0",
+  "tokens": {
+    "bg": "#f3f8fc",
+    "side": "#e6f0f8",
+    "raised": "#ffffff",
+    "ink": "#0f2438",
+    "soft": "#27435c",
+    "muted": "#4a6580",
+    "faint": "#5f7a95",
+    "edge": "#7f9ab3",
+    "hair": "#d0e0ee",
+    "violet": "#1a6fc4",
+    "accent": "#0e86a8",
+    "radius-m": "10px",
+    "radius-l": "16px",
+    "codebg": "#e9f2fa"
+  },
+  "dark": {
+    "bg": "#0a1622",
+    "side": "#08121c",
+    "raised": "#0e1c2b",
+    "ink": "#e2f0fb",
+    "soft": "#b9d2e6",
+    "muted": "#8fafc9",
+    "faint": "#7d9cb5",
+    "edge": "#5a7791",
+    "hair": "#1b3044",
+    "violet": "#5fb2ff",
+    "accent": "#5ad0ee",
+    "codebg": "#0c1e2e"
+  },
+  "assets": {
+    "splashMotion": "fast",
+    "welcome": { "title": "今天想做点什么？", "subtitle": "海洋皮肤" }
+  }
+}

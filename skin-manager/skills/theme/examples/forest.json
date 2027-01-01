@@ -1,0 +1,38 @@
+{
+  "schema": "freehand-theme/1",
+  "id": "forest",
+  "name": "森林",
+  "author": "FreeHand",
+  "description": "深绿底色配薄荷强调色的森林风皮肤",
+  "version": "1.0.0",
+  "tokens": {
+    "bg": "#f4f8f5",
+    "side": "#e8f1ea",
+    "raised": "#ffffff",
+    "ink": "#16301f",
+    "soft": "#2c4a36",
+    "muted": "#4c6a56",
+    "faint": "#5d7a66",
+    "edge": "#8aa893",
+    "hair": "#d3e2d7",
+    "violet": "#1f8a53",
+    "accent": "#1f6f8a",
+    "pink": "#b04a6a",
+    "codebg": "#eaf2ec"
+  },
+  "dark": {
+    "bg": "#0c1b14",
+    "side": "#0a1610",
+    "raised": "#102219",
+    "ink": "#e6f4ea",
+    "soft": "#c2d9c9",
+    "muted": "#9dbba6",
+    "faint": "#88a691",
+    "edge": "#5d7a66",
+    "hair": "#1f3328",
+    "violet": "#4fd18b",
+    "accent": "#67c7e0",
+    "pink": "#f08fb0",
+    "codebg": "#0f2419"
+  }
+}

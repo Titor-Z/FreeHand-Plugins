@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1600" width="400" height="1600" aria-hidden="true">
+  <defs>
+    <g id="cloudShape" fill="currentColor">
+      <rect x="-24" y="32" width="300" height="48" rx="24"/>
+      <circle cx="12" cy="40" r="32"/>
+      <circle cx="70" cy="24" r="48"/>
+      <circle cx="138" cy="30" r="40"/>
+      <circle cx="196" cy="42" r="28"/>
+      <circle cx="252" cy="54" r="26"/>
+    </g>
+    <g id="cloudCurls" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-4 46 C-4 33 10 26 20 35 C27 42 22 54 12 54 C4 54 0 46 5 40"/>
+      <path d="M44 32 C42 12 66 2 82 18 C92 30 82 48 66 46 C54 44 52 32 62 28"/>
+      <path d="M114 42 C112 26 132 18 146 30 C154 38 148 52 136 50 C128 48 128 40 134 38"/>
+      <path d="M178 54 C176 42 190 36 200 44 C206 50 202 60 194 58"/>
+      <path d="M230 66 C240 52 258 52 268 62 C275 70 268 82 256 80"/>
+    </g>
+    <path id="spark" d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/>
+  </defs>
+
+  <!-- top-left auspicious clouds -->
+  <g opacity=".5">
+    <g transform="translate(-86 128) scale(0.92)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#c8102e"/></g>
+    <g transform="translate(-104 146) scale(0.94)" style="color:#c8102e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#f2c14e"/></g>
+  </g>
+
+  <!-- small cloud accent: top-right -->
+  <g opacity=".42">
+    <g transform="translate(286 170) scale(0.5)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#c8102e"/></g>
+  </g>
+
+  <!-- hanging lantern: left -->
+  <g opacity=".82">
+    <path d="M128 0 V46" fill="none" stroke="#f2c14e" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="128" cy="26" r="3.8" fill="#f2c14e"/>
+    <ellipse cx="128" cy="104" rx="46" ry="52" fill="#c8102e"/>
+    <ellipse cx="107.6" cy="98.4" rx="7.4" ry="20.8" fill="#f2c14e" opacity=".28"/>
+    <g fill="none" stroke="#f2c14e" stroke-linecap="round">
+      <path d="M128 54 V150" stroke-width="2.2" opacity=".8"/>
+      <path d="M128 54 C101.4 88.8 101.4 115.2 128 150" stroke-width="2.2" opacity=".55"/>
+      <path d="M128 54 C154.6 88.8 154.6 115.2 128 150" stroke-width="2.2" opacity=".55"/>
+    </g>
+    <rect x="100" y="46" width="56" height="13" rx="4" fill="#f2c14e"/>
+    <rect x="107" y="152" width="42" height="11" rx="4" fill="#f2c14e"/>
+    <path d="M128 163 V190" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+    <g transform="translate(128 173) rotate(45)"><rect x="-4.5" y="-4.5" width="9" height="9" rx="1.5" fill="#c8102e" stroke="#f2c14e" stroke-width="1.8"/></g>
+    <path d="M128 190 L122 204 M128 190 L128 207 M128 190 L134 204" fill="none" stroke="#f2c14e" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- hanging lantern: right, smaller -->
+  <g opacity=".78">
+    <path d="M294 0 V30" fill="none" stroke="#f2c14e" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="294" cy="18" r="3.2" fill="#f2c14e"/>
+    <ellipse cx="294" cy="82" rx="33" ry="38" fill="#c8102e"/>
+    <ellipse cx="279.4" cy="78" rx="5.3" ry="15.2" fill="#f2c14e" opacity=".28"/>
+    <g fill="none" stroke="#f2c14e" stroke-linecap="round">
+      <path d="M294 44 V120" stroke-width="1.9" opacity=".8"/>
+      <path d="M294 44 C274.9 70 274.9 94 294 120" stroke-width="1.9" opacity=".55"/>
+      <path d="M294 44 C313.1 70 313.1 94 294 120" stroke-width="1.9" opacity=".55"/>
+    </g>
+    <rect x="272" y="38" width="44" height="10" rx="3.5" fill="#f2c14e"/>
+    <rect x="277" y="118" width="34" height="9" rx="3.5" fill="#f2c14e"/>
+    <path d="M294 127 V150" fill="none" stroke="#f2c14e" stroke-width="2.2" stroke-linecap="round"/>
+    <g transform="translate(294 136) rotate(45)"><rect x="-3.5" y="-3.5" width="7" height="7" rx="1.2" fill="#c8102e" stroke="#f2c14e" stroke-width="1.5"/></g>
+    <path d="M294 150 L289 162 M294 150 L294 164 M294 150 L299 162" fill="none" stroke="#f2c14e" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- firecracker string: right edge, upper -->
+  <g opacity=".7">
+    <path d="M356 250 C346 280 360 320 350 360" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="356" cy="250" r="4" fill="#f2c14e"/>
+    <g transform="translate(350 368) rotate(45)"><rect x="-5" y="-5" width="10" height="10" rx="1.5" fill="#c8102e" stroke="#f2c14e" stroke-width="1.8"/></g>
+    <path d="M355 284 L340 284" fill="none" stroke="#f2c14e" stroke-width="1.8" stroke-linecap="round"/>
+    <g transform="translate(340 284) rotate(-22)"><rect x="-6.5" y="-16" width="13" height="32" rx="3" fill="#c8102e"/><rect x="-6.5" y="-11.5" width="13" height="2.8" fill="#f2c14e"/><rect x="-6.5" y="8.5" width="13" height="2.8" fill="#f2c14e"/></g>
+    <path d="M353 314 L338 314" fill="none" stroke="#f2c14e" stroke-width="1.8" stroke-linecap="round"/>
+    <g transform="translate(338 314) rotate(-18)"><rect x="-6.5" y="-16" width="13" height="32" rx="3" fill="#c8102e"/><rect x="-6.5" y="-11.5" width="13" height="2.8" fill="#f2c14e"/><rect x="-6.5" y="8.5" width="13" height="2.8" fill="#f2c14e"/></g>
+    <path d="M355 344 L340 344" fill="none" stroke="#f2c14e" stroke-width="1.8" stroke-linecap="round"/>
+    <g transform="translate(340 344) rotate(-24)"><rect x="-6.5" y="-16" width="13" height="32" rx="3" fill="#c8102e"/><rect x="-6.5" y="-11.5" width="13" height="2.8" fill="#f2c14e"/><rect x="-6.5" y="8.5" width="13" height="2.8" fill="#f2c14e"/></g>
+  </g>
+
+  <!-- sparse sparks along the edges -->
+  <g opacity=".55">
+    <g transform="translate(352 470) rotate(8) scale(0.62)" fill="#f2c14e"><use href="#spark"/></g>
+    <g transform="translate(46 590) rotate(14) scale(0.5)" fill="#c8102e"><use href="#spark"/></g>
+    <g transform="translate(356 760) rotate(0) scale(0.44)" fill="#c8102e"><use href="#spark"/></g>
+    <g transform="translate(44 980) rotate(10) scale(0.52)" fill="#f2c14e"><use href="#spark"/></g>
+    <g transform="translate(354 1130) rotate(16) scale(0.5)" fill="#f2c14e"><use href="#spark"/></g>
+    <circle cx="356" cy="540" r="3" fill="#c8102e"/>
+    <circle cx="42" cy="850" r="3" fill="#f2c14e"/>
+    <circle cx="356" cy="1040" r="2.6" fill="#c8102e"/>
+  </g>
+
+  <!-- bottom-left closing clouds -->
+  <g opacity=".5">
+    <g transform="translate(-84 1424) scale(1.12)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#c8102e"/></g>
+    <g transform="translate(-102 1442) scale(1.15)" style="color:#c8102e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#f2c14e"/></g>
+    <g transform="translate(140 1528) scale(0.6)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#c8102e"/></g>
+    <g transform="translate(128 1542) scale(0.58)" style="color:#c8102e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#f2c14e"/></g>
+  </g>
+
+  <!-- bottom-right closing clouds -->
+  <g opacity=".5">
+    <g transform="translate(258 1462) scale(1)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#c8102e"/></g>
+    <g transform="translate(242 1480) scale(0.98)" style="color:#c8102e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#f2c14e"/></g>
+    <g transform="translate(210 1560) scale(0.42)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#c8102e"/></g>
+  </g>
+</svg>

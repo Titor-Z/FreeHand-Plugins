@@ -1,0 +1,165 @@
+{
+  "schema": "freehand-theme/1",
+  "id": "lamei",
+  "name": "腊梅 · 元旦",
+  "author": "FreeHand",
+  "description": "宋式简雅的元旦皮肤：亮色为宣纸米白底、朱砂红与暗金点缀；暗色为墨夜虹桥夜游——斜看虹桥、桥上行人、满天孔明灯。",
+  "version": "1.0.0",
+  "tokens": {
+    "bg": "#f4f0e6",
+    "side": "#ece5d5",
+    "raised": "#fbf8f1",
+    "hover": "rgba(168, 50, 42, .06)",
+    "press": "rgba(168, 50, 42, .11)",
+    "fill": "rgba(168, 50, 42, .06)",
+    "fill-strong": "rgba(166, 61, 47, .10)",
+    "thumb": "#fbf8f1",
+    "select": "rgba(168, 50, 42, .16)",
+    "ink": "#3a342a",
+    "soft": "#544c3e",
+    "muted": "#7a705f",
+    "faint": "#8a8070",
+    "edge": "#c2a878",
+    "hair": "#e6dcc9",
+    "violet": "#a8322a",
+    "accent": "#8a6a3a",
+    "pink": "#b5544e",
+    "red": "#a8322a",
+    "ok": "#5a7a52",
+    "amber": "#a67c3d",
+    "add": "#e9f0e2",
+    "del": "#f5e4df",
+    "codebg": "#efe9dc",
+    "syntax-keyword": "#a63d2f",
+    "syntax-string": "#5a7a52",
+    "syntax-number": "#a67c3d",
+    "syntax-function": "#8a6a3a",
+    "syntax-type": "#7b6a4e",
+    "radius-l": "14px",
+    "radius-xl": "18px",
+    "shadow": "0 1px 2px rgba(120, 70, 30, .07), 0 8px 24px rgba(120, 70, 30, .12)",
+    "spectrum": "linear-gradient(90deg, #a8322a 0%, #c2675a 40%, #c9a86a 75%, #e0c894 100%)"
+  },
+  "assets": {
+    "logo": "assets/logo.svg",
+    "logoDark": "assets/logo.svg",
+    "favicon": "assets/favicon.svg",
+    "welcomeBrand": {
+      "file": "assets/welcome-brand.svg",
+      "mode": "raster"
+    },
+    "welcomeTagline": {
+      "file": "assets/welcome-tagline.svg",
+      "mode": "raster"
+    },
+    "splash": {
+      "file": "assets/splash-anim.svg",
+      "mode": "raster",
+      "animation": "none"
+    },
+    "splashMotion": "standard",
+    "splashDuration": 6500,
+    "welcome": {
+      "title": "元旦快乐",
+      "subtitle": "岁序更新 · 万事顺遂"
+    },
+    "wallpaper": {
+      "file": "assets/wallpaper.svg",
+      "animation": "static",
+      "opacity": 1,
+      "blur": 0
+    },
+    "sidebarBackground": {
+      "file": "assets/sidebar-bg.svg",
+      "opacity": 0.55,
+      "blur": 0
+    },
+    "welcomeBackground": {
+      "file": "assets/welcome-scene.svg",
+      "animation": "static",
+      "opacity": 1,
+      "blur": 0
+    },
+    "composerLeft": {
+      "file": "assets/composer-left.svg",
+      "mode": "raster"
+    },
+    "composerRight": {
+      "file": "assets/composer-right.svg",
+      "mode": "raster"
+    },
+    "composerTop": {
+      "file": "assets/composer-top.svg",
+      "mode": "raster"
+    },
+    "wallpaperDark": {
+      "file": "assets/wallpaper-dark.svg",
+      "animation": "static",
+      "opacity": 1,
+      "blur": 0
+    },
+    "welcomeBackgroundDark": {
+      "file": "assets/welcome-scene-dark.svg",
+      "animation": "static",
+      "opacity": 1,
+      "blur": 0
+    },
+    "splashDark": {
+      "file": "assets/splash-dark.svg",
+      "mode": "raster",
+      "animation": "none"
+    },
+    "welcomeTaglineDark": {
+      "file": "assets/welcome-tagline-dark.svg",
+      "mode": "raster"
+    },
+    "composerLeftDark": {
+      "file": "assets/composer-left-dark.svg",
+      "mode": "raster"
+    },
+    "composerRightDark": {
+      "file": "assets/composer-right-dark.svg",
+      "mode": "raster"
+    },
+    "composerTopDark": {
+      "file": "assets/composer-top-dark.svg",
+      "mode": "raster"
+    }
+  },
+  "appearance": "auto",
+  "dark": {
+    "bg": "#0f131a",
+    "side": "#0b0f15",
+    "raised": "#161c26",
+    "hover": "rgba(232, 200, 140, .07)",
+    "press": "rgba(232, 200, 140, .12)",
+    "fill": "rgba(232, 200, 140, .07)",
+    "fill-strong": "rgba(232, 200, 140, .13)",
+    "thumb": "#2a323f",
+    "select": "rgba(196, 85, 63, .34)",
+    "ink": "#ece4d4",
+    "soft": "#cfc5b2",
+    "muted": "#9c9484",
+    "faint": "#8d8577",
+    "edge": "#6f6656",
+    "hair": "#2a2620",
+    "violet": "#c4553f",
+    "accent": "#c9a86a",
+    "pink": "#c47f76",
+    "red": "#c4553f",
+    "ok": "#7fa06a",
+    "amber": "#c9a04a",
+    "add": "#1c2a1c",
+    "del": "#33191a",
+    "codebg": "#141a22",
+    "syntax-keyword": "#d98a72",
+    "syntax-string": "#93b47f",
+    "syntax-number": "#d9b36a",
+    "syntax-function": "#c9a86a",
+    "syntax-type": "#9db6c9",
+    "radius-l": "14px",
+    "radius-xl": "18px",
+    "shadow": "0 1px 2px rgba(0, 0, 0, .5), 0 10px 28px rgba(0, 0, 0, .55)",
+    "spectrum": "linear-gradient(90deg, #c4553f 0%, #e07a5f 40%, #c9a86a 75%, #e6cf9a 100%)"
+  }
+}

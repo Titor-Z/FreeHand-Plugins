@@ -1,0 +1,4 @@
+{
+  "protocol": "freehand-theme/1",
+  "description": "皮肤管理器宿主半由运行时 sidecar 直接承载：皮肤读写、安装、单激活与当前生效皮肤均经 plugin.call → theme.* 提供。"
+}

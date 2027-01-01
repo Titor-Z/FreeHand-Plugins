@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" aria-hidden="true">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060a14"/><stop offset="0.62" stop-color="#0c1322"/><stop offset="1" stop-color="#15213a"/></linearGradient>
+  <radialGradient id="lglow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb86b" stop-opacity=".5"/><stop offset="0.5" stop-color="#ffb86b" stop-opacity=".18"/><stop offset="1" stop-color="#ffb86b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="lbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd28a"/><stop offset="0.55" stop-color="#eb9a45"/><stop offset="1" stop-color="#b5652b"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<path d="M0 700 L140 676 L240 692 L360 668 L480 694 L600 722 L680 760 L1600 1000 L0 1000 Z" fill="#070b13"/>
+<path d="M760 760 L860 726 L980 698 L1100 676 L1200 690 L1600 1000 L0 1000 Z" fill="#070b13"/>
+<g transform="translate(873.7603849795596 594.0099655027915)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="0.4s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;11 -369" dur="14.0s" begin="0.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="0.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-4.0" r="65.5" fill="url(#lglow)"/>
+    <path d="M-17.1 -4.0 L-13.1 -37.9 Q0 -45.5 13.1 -37.9 L17.1 -4.0 Q0 12.8 -17.1 -4.0 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.8" rx="8.5" ry="4.0" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.8" r="4.0" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(816.6419848356923 562.4162785055939)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="0.7s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;-1 -276" dur="14.0s" begin="0.7s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="0.7s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-2.9" r="46.9" fill="url(#lglow)"/>
+    <path d="M-12.2 -2.9 L-9.4 -27.1 Q0 -32.6 9.4 -27.1 L12.2 -2.9 Q0 9.1 -12.2 -2.9 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.6" rx="6.1" ry="2.9" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.6" r="2.9" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(837.2768705270948 565.2479530226308)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="1.0s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;7 -168" dur="14.0s" begin="1.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="1.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-1.6" r="25.5" fill="url(#lglow)"/>
+    <path d="M-6.7 -1.6 L-5.1 -14.8 Q0 -17.7 5.1 -14.8 L6.7 -1.6 Q0 5.0 -6.7 -1.6 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.3" rx="3.3" ry="1.6" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.3" r="1.6" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(730.4685331578205 532.0860441552326)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="1.2s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;10 -186" dur="14.0s" begin="1.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="1.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-1.8" r="29.0" fill="url(#lglow)"/>
+    <path d="M-7.6 -1.8 L-5.8 -16.8 Q0 -20.1 5.8 -16.8 L7.6 -1.8 Q0 5.6 -7.6 -1.8 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.4" rx="3.8" ry="1.8" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.4" r="1.8" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(681.6326405985466 525.5271782772339)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="1.5s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;4 -198" dur="14.0s" begin="1.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="1.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-1.9" r="31.4" fill="url(#lglow)"/>
+    <path d="M-8.2 -1.9 L-6.3 -18.2 Q0 -21.8 6.3 -18.2 L8.2 -1.9 Q0 6.1 -8.2 -1.9 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.4" rx="4.1" ry="1.9" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.4" r="1.9" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(666.736369539173 465.84404891675536)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="1.8s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;-6 -161" dur="14.0s" begin="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-1.5" r="24.1" fill="url(#lglow)"/>
+    <path d="M-6.3 -1.5 L-4.8 -14.0 Q0 -16.8 4.8 -14.0 L6.3 -1.5 Q0 4.7 -6.3 -1.5 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.3" rx="3.1" ry="1.5" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.3" r="1.5" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(654.9309794708483 466.53231104227535)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="2.1s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;-3 -288" dur="14.0s" begin="2.1s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="2.1s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-3.0" r="49.3" fill="url(#lglow)"/>
+    <path d="M-12.9 -3.0 L-9.9 -28.5 Q0 -34.2 9.9 -28.5 L12.9 -3.0 Q0 9.6 -12.9 -3.0 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.6" rx="6.4" ry="3.0" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.6" r="3.0" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(582.226192861304 414.95542645003695)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="2.4s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;-12 -331" dur="14.0s" begin="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-3.5" r="58.0" fill="url(#lglow)"/>
+    <path d="M-15.1 -3.5 L-11.6 -33.5 Q0 -40.2 11.6 -33.5 L15.1 -3.5 Q0 11.3 -15.1 -3.5 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.7" rx="7.6" ry="3.5" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.7" r="3.5" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(522.7949354985639 383.78869805141176)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="2.6s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;-2 -281" dur="14.0s" begin="2.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="2.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-2.9" r="48.0" fill="url(#lglow)"/>
+    <path d="M-12.5 -2.9 L-9.6 -27.7 Q0 -33.3 9.6 -27.7 L12.5 -2.9 Q0 9.3 -12.5 -2.9 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.6" rx="6.3" ry="2.9" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.6" r="2.9" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(510.0843155386964 374.2786312800542)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="2.9s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -186" dur="14.0s" begin="2.9s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="2.9s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-1.8" r="29.0" fill="url(#lglow)"/>
+    <path d="M-7.6 -1.8 L-5.8 -16.8 Q0 -20.1 5.8 -16.8 L7.6 -1.8 Q0 5.6 -7.6 -1.8 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.4" rx="3.8" ry="1.8" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.4" r="1.8" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(497.5630678295088 334.47895650866286)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="3.2s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;-2 -324" dur="14.0s" begin="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-3.4" r="56.6" fill="url(#lglow)"/>
+    <path d="M-14.8 -3.4 L-11.3 -32.7 Q0 -39.3 11.3 -32.7 L14.8 -3.4 Q0 11.0 -14.8 -3.4 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.7" rx="7.4" ry="3.4" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.7" r="3.4" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(403.5699503716816 318.9893055575411)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="3.5s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;8 -309" dur="14.0s" begin="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-3.3" r="53.5" fill="url(#lglow)"/>
+    <path d="M-13.9 -3.3 L-10.7 -30.9 Q0 -37.1 10.7 -30.9 L13.9 -3.3 Q0 10.4 -13.9 -3.3 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.7" rx="7.0" ry="3.3" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.7" r="3.3" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(274.87691842335363 201.01963422652636)" opacity="0">
+  <animate attributeName="opacity" values="0;1.0;1.0;0" keyTimes="0;0.08;0.9;1" dur="14.0s" begin="4.3s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -314" dur="14.0s" begin="4.3s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1" keyTimes="0;1" additive="sum"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="4.5s" begin="4.3s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+    <circle cx="0" cy="-3.3" r="54.5" fill="url(#lglow)"/>
+    <path d="M-14.2 -3.3 L-10.9 -31.5 Q0 -37.8 10.9 -31.5 L14.2 -3.3 Q0 10.6 -14.2 -3.3 Z" fill="url(#lbody)"/>
+    <ellipse cx="0" cy="-0.7" rx="7.1" ry="3.3" fill="#ffe4b8" opacity=".9"/>
+    <circle cx="0" cy="-0.7" r="3.3" fill="#fff6e0"/>
+  </g>
+</g>
+<g transform="translate(600 186)"><g opacity="0"><animate attributeName="opacity" values="0;1" dur="1.0s" begin="1.0s" fill="freeze"/><text x="0" y="0" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="82" font-weight="600" fill="#e6cf9a" letter-spacing="14">元旦快乐</text></g></g>
+<g transform="translate(600 248)"><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.9s" begin="2.0s" fill="freeze"/><text x="0" y="0" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="28" fill="#c9a86a" letter-spacing="8">岁序更新 · 万事顺遂</text></g></g>
+<g transform="translate(600 296)"><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.9s" begin="2.9s" fill="freeze"/><text x="0" y="0" text-anchor="middle" font-family="PingFang SC, Helvetica Neue, sans-serif" font-size="20" fill="#9c9484" letter-spacing="6">愿新岁平安喜乐，所求皆如愿</text></g></g>
+<rect x="0" y="0" width="1200" height="760" fill="#060a14" opacity="0"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.905;1" dur="6.3s" begin="0s" fill="freeze"/></rect>
+</svg>

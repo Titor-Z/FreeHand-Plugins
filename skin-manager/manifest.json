@@ -1,0 +1,24 @@
+{
+  "id": "skin-manager",
+  "title": "皮肤",
+  "description": "管理 FreeHand 的外观皮肤：安装、启用、查看详情与编辑，同一时刻只启用一套皮肤，停用即回到官方默认外观；附 theme skill，可让模型按皮肤规格为你制作皮肤。",
+  "version": "0.1.0",
+  "engines": {
+    "freehand": ">=0.2.0",
+    "catalog": "^1",
+    "running": ">=0.2.0"
+  },
+  "requires": {
+    "ui.settings": "^1.0.0",
+    "ui.theme": "^1.0.0",
+    "state.shared.read": "^1.0.0",
+    "state.shared.write": "^1.0.0"
+  },
+  "ui": {
+    "entry": "ui/index.js"
+  },
+  "host": {
+    "entry": "host/theme.json",
+    "protocol": "freehand-theme/1"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schema": "freehand-theme/1",
+  "id": "yuandan",
+  "name": "元旦 · 中国红",
+  "author": "FreeHand",
+  "description": "中国红点缀的元旦皮肤：暖纸底、灯笼 logo、祥云爆竹壁纸（缓慢漂移）、侧栏背景、新对话动画场景（灯笼轻摆 / 烟花绽放 / 星火飘落）与 4 秒动画开机画面。",
+  "version": "1.0.0",
+  "tokens": {
+    "bg": "#fff6f0",
+    "side": "#fdebe3",
+    "raised": "#ffffff",
+    "hover": "rgba(200, 16, 46, .06)",
+    "press": "rgba(200, 16, 46, .10)",
+    "fill": "rgba(200, 16, 46, .06)",
+    "fill-strong": "rgba(200, 16, 46, .12)",
+    "thumb": "#ffffff",
+    "select": "rgba(200, 16, 46, .18)",
+    "ink": "#2b0f0c",
+    "soft": "#4a1f19",
+    "muted": "#7a4238",
+    "faint": "#8d5348",
+    "edge": "#d8a79c",
+    "hair": "#f3d6cd",
+    "violet": "#c8102e",
+    "accent": "#a4161a",
+    "pink": "#e85d75",
+    "red": "#c8102e",
+    "ok": "#2f7d4f",
+    "amber": "#b45309",
+    "add": "#e7f6ec",
+    "del": "#fde3e3",
+    "codebg": "#fdf0ec",
+    "syntax-keyword": "#b3122a",
+    "syntax-string": "#3f7d4a",
+    "syntax-number": "#b45309",
+    "syntax-function": "#8a2f5e",
+    "syntax-type": "#9c3f16",
+    "radius-l": "14px",
+    "radius-xl": "18px",
+    "shadow": "0 1px 2px rgba(120, 16, 20, .08), 0 8px 24px rgba(120, 16, 20, .12)",
+    "spectrum": "linear-gradient(90deg, #c8102e 0%, #e63946 35%, #f2c14e 70%, #ffd77a 100%)"
+  },
+  "dark": {
+    "bg": "#1a0b09",
+    "side": "#150806",
+    "raised": "#24110e",
+    "hover": "rgba(255, 120, 100, .08)",
+    "press": "rgba(255, 120, 100, .14)",
+    "fill": "rgba(255, 120, 100, .08)",
+    "fill-strong": "rgba(255, 120, 100, .15)",
+    "thumb": "#4a2620",
+    "select": "rgba(255, 77, 79, .28)",
+    "ink": "#ffe9e3",
+    "soft": "#f3cfc6",
+    "muted": "#d1a398",
+    "faint": "#b98b80",
+    "edge": "#7a4b41",
+    "hair": "#3a1d18",
+    "violet": "#ff4d4f",
+    "accent": "#ff8a75",
+    "pink": "#ff8fa3",
+    "red": "#ff6b6b",
+    "ok": "#5fd08a",
+    "amber": "#f2b84e",
+    "add": "#123020",
+    "del": "#3a1418",
+    "codebg": "#2a120f",
+    "syntax-keyword": "#ff9db0",
+    "syntax-string": "#9fd48a",
+    "syntax-number": "#f2c14e",
+    "syntax-function": "#e5a0cb",
+    "syntax-type": "#ffb38a",
+    "shadow": "0 1px 2px rgba(0, 0, 0, .45), 0 10px 30px rgba(0, 0, 0, .5)",
+    "spectrum": "linear-gradient(90deg, #c8102e 0%, #e63946 35%, #f2c14e 70%, #ffd77a 100%)"
+  },
+  "assets": {
+    "logo": "assets/logo.png",
+    "logoDark": "assets/logo-dark.png",
+    "favicon": "assets/favicon.png",
+    "welcomeBrand": {
+      "file": "assets/welcome-brand.png",
+      "mode": "raster"
+    },
+    "welcomeTagline": {
+      "file": "assets/welcome-tagline.png",
+      "mode": "raster"
+    },
+    "splash": {
+      "file": "assets/splash-anim.svg",
+      "mode": "raster",
+      "animation": "none"
+    },
+    "splashMotion": "standard",
+    "welcome": {
+      "title": "元旦快乐",
+      "subtitle": "新的一年，红红火火"
+    },
+    "wallpaper": {
+      "file": "assets/wallpaper.svg",
+      "animation": "drift",
+      "opacity": 1,
+      "blur": 0
+    },
+    "wallpaperDark": {
+      "file": "assets/wallpaper-dark.svg",
+      "animation": "drift",
+      "opacity": 1,
+      "blur": 0
+    },
+    "sidebarBackground": {
+      "file": "assets/sidebar-bg.svg",
+      "opacity": 0.9,
+      "blur": 0
+    },
+    "welcomeBackground": {
+      "file": "assets/welcome-scene.svg",
+      "animation": "static",
+      "opacity": 1,
+      "blur": 0
+    },
+    "splashDuration": 4300
+  }
+}

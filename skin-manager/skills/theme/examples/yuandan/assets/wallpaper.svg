@@ -1,0 +1,387 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" aria-hidden="true">
+  <defs>
+    <g id="cloudShape" fill="currentColor">
+      <rect x="-24" y="32" width="300" height="48" rx="24"/>
+      <circle cx="12" cy="40" r="32"/>
+      <circle cx="70" cy="24" r="48"/>
+      <circle cx="138" cy="30" r="40"/>
+      <circle cx="196" cy="42" r="28"/>
+      <circle cx="252" cy="54" r="26"/>
+    </g>
+    <g id="cloudCurls" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-4 46 C-4 33 10 26 20 35 C27 42 22 54 12 54 C4 54 0 46 5 40"/>
+      <path d="M44 32 C42 12 66 2 82 18 C92 30 82 48 66 46 C54 44 52 32 62 28"/>
+      <path d="M114 42 C112 26 132 18 146 30 C154 38 148 52 136 50 C128 48 128 40 134 38"/>
+      <path d="M178 54 C176 42 190 36 200 44 C206 50 202 60 194 58"/>
+      <path d="M230 66 C240 52 258 52 268 62 C275 70 268 82 256 80"/>
+    </g>
+  </defs>
+
+  <!-- paper ground -->
+  <rect width="1600" height="1000" fill="#fff6f0"/>
+
+  <!-- corner halos and dotted rings -->
+  <circle cx="80" cy="50" r="250" fill="#c8102e" opacity=".055"/>
+  <circle cx="80" cy="50" r="310" fill="none" stroke="#c99631" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1 13" opacity=".6"/>
+  <circle cx="1540" cy="960" r="240" fill="#f2c14e" opacity=".12"/>
+  <circle cx="1540" cy="960" r="310" fill="none" stroke="#c99631" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1 13" opacity=".6"/>
+
+  <!-- frame -->
+  <rect x="32" y="32" width="1536" height="936" rx="46" fill="none" stroke="#c99631" stroke-width="2.6" opacity=".85"/>
+  <rect x="46" y="46" width="1508" height="908" rx="34" fill="none" stroke="#c8102e" stroke-width="1.5" opacity=".20"/>
+  <g transform="translate(800 32) rotate(45)"><rect x="-11" y="-11" width="22" height="22" rx="2" fill="#c8102e" stroke="#f2c14e" stroke-width="2.4"/><rect x="-4.18" y="-4.18" width="8.36" height="8.36" rx="1" fill="#f2c14e"/></g>
+  <g transform="translate(800 968) rotate(45)"><rect x="-11" y="-11" width="22" height="22" rx="2" fill="#c8102e" stroke="#f2c14e" stroke-width="2.4"/><rect x="-4.18" y="-4.18" width="8.36" height="8.36" rx="1" fill="#f2c14e"/></g>
+  <g transform="translate(32 500) rotate(45)"><rect x="-7.5" y="-7.5" width="15.0" height="15.0" rx="2" fill="#f2c14e"/><rect x="-2.85" y="-2.85" width="5.7" height="5.7" rx="1" fill="#c8102e"/></g>
+  <g transform="translate(1568 500) rotate(45)"><rect x="-7.5" y="-7.5" width="15.0" height="15.0" rx="2" fill="#f2c14e"/><rect x="-2.85" y="-2.85" width="5.7" height="5.7" rx="1" fill="#c8102e"/></g>
+
+  <!-- top-left auspicious clouds -->
+  <g transform="translate(-92 286) scale(1.4)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#9b0d25"/></g>
+  <g transform="translate(-112 306) scale(1.42)" style="color:#c8102e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#f2c14e"/></g>
+  <g transform="translate(26 392) scale(0.62)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#9b0d25"/></g>
+
+  <!-- hanging lanterns: top-left -->
+  <path d="M158 0 V63" fill="none" stroke="#c99631" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="158" cy="40" r="4.5" fill="#f2c14e"/>
+    <ellipse cx="158" cy="134" rx="60" ry="68" fill="#c8102e"/>
+    <ellipse cx="131.6" cy="127.2" rx="9.6" ry="27.2" fill="#e14a61" opacity=".38"/>
+    <g fill="none" stroke="#f2c14e" stroke-linecap="round">
+    <path d="M158 70 V198" stroke-width="2.4" opacity=".8"/>
+    <path d="M158 70 C118.4 114.96 118.4 153.04 158 198" stroke-width="2.4" opacity=".55"/>
+    <path d="M158 70 C197.6 114.96 197.6 153.04 158 198" stroke-width="2.4" opacity=".55"/>
+    </g>
+    <rect x="125" y="63" width="66" height="16" rx="4" fill="#f2c14e"/>
+    <rect x="132" y="75.5" width="52" height="2" rx="1" fill="#c99631" opacity=".65"/>
+    <rect x="135" y="200" width="46" height="13" rx="4" fill="#f2c14e"/>
+    <path d="M158 213 V244" fill="none" stroke="#c99631" stroke-width="2.8" stroke-linecap="round"/>
+    <g transform="translate(158 223) rotate(45)"><rect x="-5.5" y="-5.5" width="11" height="11" rx="2" fill="#c8102e" stroke="#c99631" stroke-width="2"/></g>
+    <path d="M158 244 L151 262 M158 244 L158 265 M158 244 L165 262" fill="none" stroke="#c99631" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M282 0 V55" fill="none" stroke="#c99631" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="282" cy="30" r="4.5" fill="#f2c14e"/>
+    <ellipse cx="282" cy="110" rx="44" ry="52" fill="#c8102e"/>
+    <ellipse cx="262.64" cy="104.8" rx="7.04" ry="20.8" fill="#e14a61" opacity=".38"/>
+    <g fill="none" stroke="#f2c14e" stroke-linecap="round">
+    <path d="M282 62 V158" stroke-width="2.4" opacity=".8"/>
+    <path d="M282 62 C252.96 95.44 252.96 124.56 282 158" stroke-width="2.4" opacity=".55"/>
+    <path d="M282 62 C311.04 95.44 311.04 124.56 282 158" stroke-width="2.4" opacity=".55"/>
+    </g>
+    <rect x="257" y="55" width="50" height="13" rx="4" fill="#f2c14e"/>
+    <rect x="264" y="64.5" width="36" height="2" rx="1" fill="#c99631" opacity=".65"/>
+    <rect x="265" y="160" width="34" height="11" rx="4" fill="#f2c14e"/>
+    <path d="M282 171 V200" fill="none" stroke="#c99631" stroke-width="2.8" stroke-linecap="round"/>
+    <g transform="translate(282 181) rotate(45)"><rect x="-5.5" y="-5.5" width="11" height="11" rx="2" fill="#c8102e" stroke="#c99631" stroke-width="2"/></g>
+    <path d="M282 200 L275 218 M282 200 L282 221 M282 200 L289 218" fill="none" stroke="#c99631" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- hanging lanterns: top-right -->
+  <path d="M1255 0 V55" fill="none" stroke="#c99631" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1255" cy="30" r="4.5" fill="#f2c14e"/>
+    <ellipse cx="1255" cy="110" rx="44" ry="52" fill="#c8102e"/>
+    <ellipse cx="1235.64" cy="104.8" rx="7.04" ry="20.8" fill="#e14a61" opacity=".38"/>
+    <g fill="none" stroke="#f2c14e" stroke-linecap="round">
+    <path d="M1255 62 V158" stroke-width="2.4" opacity=".8"/>
+    <path d="M1255 62 C1225.96 95.44 1225.96 124.56 1255 158" stroke-width="2.4" opacity=".55"/>
+    <path d="M1255 62 C1284.04 95.44 1284.04 124.56 1255 158" stroke-width="2.4" opacity=".55"/>
+    </g>
+    <rect x="1230" y="55" width="50" height="13" rx="4" fill="#f2c14e"/>
+    <rect x="1237" y="64.5" width="36" height="2" rx="1" fill="#c99631" opacity=".65"/>
+    <rect x="1238" y="160" width="34" height="11" rx="4" fill="#f2c14e"/>
+    <path d="M1255 171 V200" fill="none" stroke="#c99631" stroke-width="2.8" stroke-linecap="round"/>
+    <g transform="translate(1255 181) rotate(45)"><rect x="-5.5" y="-5.5" width="11" height="11" rx="2" fill="#c8102e" stroke="#c99631" stroke-width="2"/></g>
+    <path d="M1255 200 L1248 218 M1255 200 L1255 221 M1255 200 L1262 218" fill="none" stroke="#c99631" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M1372 0 V63" fill="none" stroke="#c99631" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1372" cy="40" r="4.5" fill="#f2c14e"/>
+    <ellipse cx="1372" cy="134" rx="60" ry="68" fill="#c8102e"/>
+    <ellipse cx="1345.6" cy="127.2" rx="9.6" ry="27.2" fill="#e14a61" opacity=".38"/>
+    <g fill="none" stroke="#f2c14e" stroke-linecap="round">
+    <path d="M1372 70 V198" stroke-width="2.4" opacity=".8"/>
+    <path d="M1372 70 C1332.4 114.96 1332.4 153.04 1372 198" stroke-width="2.4" opacity=".55"/>
+    <path d="M1372 70 C1411.6 114.96 1411.6 153.04 1372 198" stroke-width="2.4" opacity=".55"/>
+    </g>
+    <rect x="1339" y="63" width="66" height="16" rx="4" fill="#f2c14e"/>
+    <rect x="1346" y="75.5" width="52" height="2" rx="1" fill="#c99631" opacity=".65"/>
+    <rect x="1349" y="200" width="46" height="13" rx="4" fill="#f2c14e"/>
+    <path d="M1372 213 V244" fill="none" stroke="#c99631" stroke-width="2.8" stroke-linecap="round"/>
+    <g transform="translate(1372 223) rotate(45)"><rect x="-5.5" y="-5.5" width="11" height="11" rx="2" fill="#c8102e" stroke="#c99631" stroke-width="2"/></g>
+    <path d="M1372 244 L1365 262 M1372 244 L1372 265 M1372 244 L1379 262" fill="none" stroke="#c99631" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- fireworks: right edge -->
+  <g transform="translate(1504 188)">
+    <g fill="none" stroke="#f2c14e" stroke-width="4.87" stroke-linecap="round">
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(0)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(30)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(60)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(90)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(120)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(150)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(180)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(210)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(240)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(270)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(300)"/>
+    <line x1="28.56" y1="0" x2="67.2" y2="0" transform="rotate(330)"/>
+    </g>
+    <g fill="#f2c14e">
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(0)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(30)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(60)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(90)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(120)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(150)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(180)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(210)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(240)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(270)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(300)"/>
+    <circle cx="80.64" cy="0" r="4.7" transform="rotate(330)"/>
+    </g>
+    <g fill="none" stroke="#c8102e" stroke-width="4.03" stroke-linecap="round">
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(15)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(45)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(75)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(105)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(135)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(165)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(195)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(225)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(255)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(285)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(315)"/>
+    <line x1="23.52" y1="0" x2="43.68" y2="0" transform="rotate(345)"/>
+    </g>
+    <g fill="#c8102e">
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(15)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(45)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(75)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(105)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(135)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(165)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(195)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(225)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(255)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(285)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(315)"/>
+    <circle cx="52.08" cy="0" r="3.53" transform="rotate(345)"/>
+    </g>
+    <circle r="9.24" fill="#c8102e"/>
+    <circle r="3.88" fill="#f9dc94"/>
+    </g>
+  <g transform="translate(1494 386)">
+    <g fill="none" stroke="#c8102e" stroke-width="3.4" stroke-linecap="round">
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(0)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(30)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(60)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(90)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(120)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(150)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(180)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(210)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(240)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(270)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(300)"/>
+    <line x1="18.36" y1="0" x2="43.2" y2="0" transform="rotate(330)"/>
+    </g>
+    <g fill="#c8102e">
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(0)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(30)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(60)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(90)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(120)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(150)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(180)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(210)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(240)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(270)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(300)"/>
+    <circle cx="51.84" cy="0" r="3.02" transform="rotate(330)"/>
+    </g>
+    <g fill="none" stroke="#f2c14e" stroke-width="3" stroke-linecap="round">
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(15)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(45)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(75)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(105)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(135)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(165)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(195)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(225)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(255)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(285)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(315)"/>
+    <line x1="15.12" y1="0" x2="28.08" y2="0" transform="rotate(345)"/>
+    </g>
+    <g fill="#f2c14e">
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(15)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(45)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(75)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(105)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(135)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(165)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(195)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(225)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(255)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(285)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(315)"/>
+    <circle cx="33.48" cy="0" r="2.27" transform="rotate(345)"/>
+    </g>
+    <circle r="5.94" fill="#f2c14e"/>
+    <circle r="2.49" fill="#f9dc94"/>
+    </g>
+  <g transform="translate(1238 372)">
+    <g fill="none" stroke="#f2c14e" stroke-width="3.4" stroke-linecap="round">
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(0)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(30)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(60)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(90)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(120)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(150)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(180)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(210)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(240)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(270)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(300)"/>
+    <line x1="11.56" y1="0" x2="27.2" y2="0" transform="rotate(330)"/>
+    </g>
+    <g fill="#f2c14e">
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(0)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(30)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(60)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(90)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(120)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(150)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(180)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(210)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(240)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(270)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(300)"/>
+    <circle cx="32.64" cy="0" r="2.6" transform="rotate(330)"/>
+    </g>
+    <g fill="none" stroke="#c8102e" stroke-width="3" stroke-linecap="round">
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(15)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(45)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(75)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(105)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(135)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(165)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(195)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(225)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(255)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(285)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(315)"/>
+    <line x1="9.52" y1="0" x2="17.68" y2="0" transform="rotate(345)"/>
+    </g>
+    <g fill="#c8102e">
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(15)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(45)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(75)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(105)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(135)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(165)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(195)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(225)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(255)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(285)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(315)"/>
+    <circle cx="21.08" cy="0" r="2.2" transform="rotate(345)"/>
+    </g>
+    <circle r="5.5" fill="#c8102e"/>
+    <circle r="2.31" fill="#f9dc94"/>
+    </g>
+  <g transform="translate(1560 498)">
+    <g fill="none" stroke="#f2c14e" stroke-width="3.4" stroke-linecap="round">
+    <line x1="7.48" y1="0" x2="17.6" y2="0" transform="rotate(0)"/>
+    <line x1="7.48" y1="0" x2="17.6" y2="0" transform="rotate(45)"/>
+    <line x1="7.48" y1="0" x2="17.6" y2="0" transform="rotate(90)"/>
+    <line x1="7.48" y1="0" x2="17.6" y2="0" transform="rotate(135)"/>
+    <line x1="7.48" y1="0" x2="17.6" y2="0" transform="rotate(180)"/>
+    <line x1="7.48" y1="0" x2="17.6" y2="0" transform="rotate(225)"/>
+    <line x1="7.48" y1="0" x2="17.6" y2="0" transform="rotate(270)"/>
+    <line x1="7.48" y1="0" x2="17.6" y2="0" transform="rotate(315)"/>
+    </g>
+    <g fill="#f2c14e">
+    <circle cx="21.12" cy="0" r="2.6" transform="rotate(0)"/>
+    <circle cx="21.12" cy="0" r="2.6" transform="rotate(45)"/>
+    <circle cx="21.12" cy="0" r="2.6" transform="rotate(90)"/>
+    <circle cx="21.12" cy="0" r="2.6" transform="rotate(135)"/>
+    <circle cx="21.12" cy="0" r="2.6" transform="rotate(180)"/>
+    <circle cx="21.12" cy="0" r="2.6" transform="rotate(225)"/>
+    <circle cx="21.12" cy="0" r="2.6" transform="rotate(270)"/>
+    <circle cx="21.12" cy="0" r="2.6" transform="rotate(315)"/>
+    </g>
+    <circle r="5.5" fill="#c8102e"/>
+    <circle r="2.31" fill="#f9dc94"/>
+    </g>
+
+  <!-- bottom-left auspicious clouds -->
+  <g transform="translate(-110 788) scale(1.5)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#9b0d25"/></g>
+  <g transform="translate(-128 810) scale(1.52)" style="color:#c8102e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#f2c14e"/></g>
+  <g transform="translate(24 890) scale(0.7)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#9b0d25"/></g>
+  <g transform="translate(196 910) scale(0.56)" style="color:#c8102e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#f2c14e"/></g>
+
+  <!-- firecracker string: bottom-left -->
+  <path d="M32 452 Q64 462 96 500" fill="none" stroke="#c99631" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="452" r="5" fill="#f2c14e"/>
+  <g transform="translate(96 500) rotate(45)"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c8102e" stroke="#f2c14e" stroke-width="2.4"/><rect x="-3.5" y="-3.5" width="7" height="7" rx="1" fill="#f2c14e"/></g>
+  <path d="M96 512 C88 580 104 680 96 772" fill="none" stroke="#c99631" stroke-width="3" stroke-linecap="round"/>
+  <path d="M96 534 L78 534" fill="none" stroke="#c99631" stroke-width="2.2" stroke-linecap="round"/>
+  <g transform="translate(78 534) rotate(-28)"><rect x="-11.0" y="-28.0" width="22" height="56" rx="5" fill="#c8102e"/><rect x="-11.0" y="-20.0" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="15.5" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="-1.5" width="22" height="3" fill="#f2c14e" opacity=".55"/><rect x="-7.0" y="-13.0" width="3" height="26" rx="1.5" fill="#9b0d25" opacity=".55"/></g>
+  <path d="M96 574 L114 574" fill="none" stroke="#c99631" stroke-width="2.2" stroke-linecap="round"/>
+  <g transform="translate(114 574) rotate(26)"><rect x="-11.0" y="-28.0" width="22" height="56" rx="5" fill="#c8102e"/><rect x="-11.0" y="-20.0" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="15.5" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="-1.5" width="22" height="3" fill="#f2c14e" opacity=".55"/><rect x="-7.0" y="-13.0" width="3" height="26" rx="1.5" fill="#9b0d25" opacity=".55"/></g>
+  <path d="M96 618 L79 618" fill="none" stroke="#c99631" stroke-width="2.2" stroke-linecap="round"/>
+  <g transform="translate(79 618) rotate(-27)"><rect x="-11.0" y="-28.0" width="22" height="56" rx="5" fill="#c8102e"/><rect x="-11.0" y="-20.0" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="15.5" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="-1.5" width="22" height="3" fill="#f2c14e" opacity=".55"/><rect x="-7.0" y="-13.0" width="3" height="26" rx="1.5" fill="#9b0d25" opacity=".55"/></g>
+  <path d="M96 660 L114 660" fill="none" stroke="#c99631" stroke-width="2.2" stroke-linecap="round"/>
+  <g transform="translate(114 660) rotate(26)"><rect x="-11.0" y="-28.0" width="22" height="56" rx="5" fill="#c8102e"/><rect x="-11.0" y="-20.0" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="15.5" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="-1.5" width="22" height="3" fill="#f2c14e" opacity=".55"/><rect x="-7.0" y="-13.0" width="3" height="26" rx="1.5" fill="#9b0d25" opacity=".55"/></g>
+  <path d="M96 704 L80 704" fill="none" stroke="#c99631" stroke-width="2.2" stroke-linecap="round"/>
+  <g transform="translate(80 704) rotate(-25)"><rect x="-11.0" y="-28.0" width="22" height="56" rx="5" fill="#c8102e"/><rect x="-11.0" y="-20.0" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="15.5" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="-1.5" width="22" height="3" fill="#f2c14e" opacity=".55"/><rect x="-7.0" y="-13.0" width="3" height="26" rx="1.5" fill="#9b0d25" opacity=".55"/></g>
+  <path d="M96 744 L112 744" fill="none" stroke="#c99631" stroke-width="2.2" stroke-linecap="round"/>
+  <g transform="translate(112 744) rotate(24)"><rect x="-11.0" y="-28.0" width="22" height="56" rx="5" fill="#c8102e"/><rect x="-11.0" y="-20.0" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="15.5" width="22" height="4.5" fill="#f2c14e"/><rect x="-11.0" y="-1.5" width="22" height="3" fill="#f2c14e" opacity=".55"/><rect x="-7.0" y="-13.0" width="3" height="26" rx="1.5" fill="#9b0d25" opacity=".55"/></g>
+  <g transform="translate(96 794)">
+    <g stroke="#f2c14e" stroke-width="3.6" stroke-linecap="round">
+    <line x1="13" y1="0" x2="28" y2="0" transform="rotate(0)"/>
+    <line x1="16" y1="0" x2="24" y2="0" transform="rotate(45)"/>
+    <line x1="13" y1="0" x2="28" y2="0" transform="rotate(90)"/>
+    <line x1="16" y1="0" x2="24" y2="0" transform="rotate(135)"/>
+    <line x1="13" y1="0" x2="28" y2="0" transform="rotate(180)"/>
+    <line x1="16" y1="0" x2="24" y2="0" transform="rotate(225)"/>
+    <line x1="13" y1="0" x2="28" y2="0" transform="rotate(270)"/>
+    <line x1="16" y1="0" x2="24" y2="0" transform="rotate(315)"/>
+    </g>
+    <g fill="#f2c14e">
+    <circle cx="33" cy="0" r="2.8" transform="rotate(0)"/>
+    <circle cx="33" cy="0" r="2.8" transform="rotate(90)"/>
+    <circle cx="33" cy="0" r="2.8" transform="rotate(180)"/>
+    <circle cx="33" cy="0" r="2.8" transform="rotate(270)"/>
+    </g>
+    <circle r="9" fill="#c8102e" stroke="#f2c14e" stroke-width="2.6"/>
+    <circle r="3" fill="#f9dc94"/>
+    </g>
+
+  <!-- bottom-right auspicious clouds -->
+  <g transform="translate(1260 790) scale(1.52)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#9b0d25"/></g>
+  <g transform="translate(1278 816) scale(1.55)" style="color:#c8102e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#f2c14e"/></g>
+  <g transform="translate(1140 898) scale(0.64)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#9b0d25"/></g>
+  <g transform="translate(1392 916) scale(0.52)" style="color:#c8102e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#f2c14e"/></g>
+  <g transform="translate(1478 934) scale(0.38)" style="color:#f2c14e"><use href="#cloudShape"/><use href="#cloudCurls" style="color:#9b0d25"/></g>
+
+  <!-- sparks and confetti -->
+  <g transform="translate(354 190) rotate(0) scale(0.86)" fill="#f2c14e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(338 456) rotate(12) scale(0.64)" fill="#c8102e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(64 478) rotate(20) scale(0.57)" fill="#c8102e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(186 548) rotate(10) scale(0.64)" fill="#f2c14e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(40 646) rotate(0) scale(0.57)" fill="#c8102e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(180 748) rotate(18) scale(0.64)" fill="#f2c14e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(1458 302) rotate(8) scale(1)" fill="#f2c14e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(1566 296) rotate(0) scale(0.64)" fill="#c8102e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(1414 442) rotate(18) scale(0.57)" fill="#c99631"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(1246 448) rotate(10) scale(0.64)" fill="#c8102e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(1530 456) rotate(0) scale(0.5)" fill="#f2c14e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(1216 742) rotate(6) scale(0.93)" fill="#f2c14e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(1328 724) rotate(16) scale(0.71)" fill="#c8102e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(1452 694) rotate(0) scale(0.57)" fill="#c99631"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <g transform="translate(1556 730) rotate(12) scale(0.64)" fill="#c8102e"><path d="M0 -14 Q2.2 -2.2 14 0 Q2.2 2.2 0 14 Q-2.2 2.2 -14 0 Q-2.2 -2.2 0 -14 Z"/></g>
+  <circle cx="368" cy="230" r="3.5" fill="#c8102e"/>
+  <circle cx="350" cy="424" r="4.5" fill="#f2c14e"/>
+  <circle cx="1470" cy="282" r="4" fill="#f2c14e"/>
+  <circle cx="1554" cy="272" r="3" fill="#c8102e"/>
+  <circle cx="1370" cy="470" r="3.5" fill="#f2c14e"/>
+  <circle cx="1206" cy="706" r="3.5" fill="#c8102e"/>
+  <circle cx="1516" cy="670" r="4" fill="#f2c14e"/>
+  <circle cx="1300" cy="752" r="3" fill="#c8102e"/>
+</svg>
